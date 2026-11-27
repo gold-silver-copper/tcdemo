@@ -1,0 +1,10 @@
+[package]
+name = "seed"
+description = "Seeded randomness and the small numbers beside it: one random generator, cell hashes, value and gradient noise in layers, smoothstep, angles, sRGB. No dependencies."
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

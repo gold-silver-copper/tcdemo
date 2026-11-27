@@ -1,0 +1,11 @@
+[package]
+name = "song"
+description = "The song model: tempo, key and scale, the form, a chord for every bar, and tracks (an instrument, a strip, clips of plain notes). No sound, no writing."
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+instruments.workspace = true
+
+[lints]
+workspace = true

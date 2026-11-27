@@ -1,0 +1,10 @@
+# The one clippy configuration of the workspace.
+
+# Tests may panic: a failed test is the panic's job.
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-indexing-slicing-in-tests = true
+
+# Names the docs use as words, not code.
+doc-valid-idents = ["SplitMix64", ".."]

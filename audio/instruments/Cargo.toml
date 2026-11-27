@@ -1,0 +1,16 @@
+[package]
+name = "instruments"
+description = "Every playable instrument by name (kits, guitars, basses, keys, leads, pads, organ, choir, bells, hand drums, gongs), each struck through one interface and usable alone."
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+dsp.workspace = true
+seed.workspace = true
+wheel.workspace = true
+
+[dev-dependencies]
+assert_no_alloc.workspace = true
+
+[lints]
+workspace = true

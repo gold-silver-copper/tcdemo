@@ -1,0 +1,20 @@
+# TERMINAL COLLECTIVE: the terminals, oldest first, in a computer science
+# lab at night, each lit by its own screen, to a dark synth score with a
+# chip heart. The Teletype prints the title; the tubes follow in their
+# order; all of them together; the last one switched off. Cuts fall on
+# four-bar phrases; the few transitions are the shots' own (a glitch, ASCII
+# cells, the tube's power).
+title TERMINAL COLLECTIVE
+bpm 140
+# shot        | bars | cut  | year | title
+teletype      | 8    | fade |      |
+teletype_wide | 4    | cut  | 1963 | TELETYPE ASR-33
+tek           | 8    | cut  | 1974 | TEKTRONIX 4014
+adm3a         | 8    | cut  | 1976 | LEAR SIEGLER ADM-3A
+ibm           | 8    | cut  | 1977 | IBM 3278
+vt100         | 8    | cut  | 1978 | DEC VT100
+pet           | 8    | cut  | 1979 | COMMODORE PET 2001-N
+vt220         | 8    | cut  | 1983 | DEC VT220
+keys          | 4    | cut  | 1985 | IBM MODEL M
+wall          | 12   | cut  |      |
+end           | 4    | cut  |      |

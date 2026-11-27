@@ -1,0 +1,16 @@
+[package]
+name = "play"
+description = "The one sound output per process: the system's audio device (cpal), WAV files, a game's music rendered ahead on its own thread, sound effects and the game's own synths, mixed without locks on the audio callback."
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+cpal.workspace = true
+dsp.workspace = true
+rtrb.workspace = true
+
+[dev-dependencies]
+assert_no_alloc.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,19 @@
+[package]
+name = "tcdemo"
+description = "TERMINAL COLLECTIVE: a demo of classic terminals in a lab at night, raymarched, to a chip-and-dubstep score."
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+window = { workspace = true, default-features = false }
+gpu.workspace = true
+play.workspace = true
+dsp.workspace = true
+mixer.workspace = true
+song.workspace = true
+instruments.workspace = true
+bytemuck.workspace = true
+wgpu.workspace = true
+
+[lints]
+workspace = true

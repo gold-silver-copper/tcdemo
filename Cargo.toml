@@ -1,0 +1,62 @@
+[workspace]
+resolver = "3"
+members = ["audio/*", "engine/*", "film"]
+default-members = ["film"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+dsp = { path = "audio/dsp" }
+play = { path = "audio/play" }
+wheel = { path = "audio/wheel" }
+song = { path = "audio/song" }
+mixer = { path = "audio/mixer" }
+instruments = { path = "audio/instruments" }
+seed = { path = "engine/seed" }
+window = { path = "engine/window" }
+gpu = { path = "engine/gpu" }
+# Outside crates: one version for the whole workspace. Members write
+# `name = { workspace = true }`.
+assert_no_alloc = { version = "1.1", default-features = false, features = ["warn_debug", "warn_release"] }
+bytemuck = { version = "1", features = ["derive"] }
+cpal = "0.18"
+gilrs = "0.11.2"
+signal-hook = "0.3.18"
+glam = "0.33"
+# The shaders' checker (gpu::wgsl::check); naga matches wgpu's.
+naga = "30.0.1"
+rtrb = "0.3"
+wgpu = { version = "30.0.1", default-features = false, features = ["std", "parking_lot", "wgsl", "vulkan", "gles", "metal", "dx12"] }
+# No adwaita title-bar drawing (Hyprland and sway draw their own).
+winit = { version = "0.30.13", default-features = false, features = ["rwh_06", "x11", "wayland", "wayland-dlopen"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+# The one lint table: every member has `[lints] workspace = true`. Code
+# outside tests must not panic.
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+indexing_slicing = "deny"
+panic = "deny"
+unreachable = "deny"
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"
+
+# No debug info in dev and test builds: they build and link faster, and a
+# panic's backtrace still names the functions.
+[profile.dev]
+opt-level = 2
+debug = false
+
+[profile.test]
+debug = false
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

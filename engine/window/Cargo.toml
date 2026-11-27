@@ -1,0 +1,21 @@
+[package]
+name = "window"
+description = "A window and its loop, input (keys, mouse with capture, wheel, typing, gamepads), a fixed-step clock."
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = ["pads"]
+# Gamepads through gilrs.
+pads = ["dep:gilrs"]
+
+[dependencies]
+winit.workspace = true
+gilrs = { workspace = true, optional = true }
+
+# Quit signals (SIGTERM, SIGINT, SIGHUP) end the loop cleanly instead of killing a presenting game.
+[target.'cfg(unix)'.dependencies]
+signal-hook.workspace = true
+
+[lints]
+workspace = true

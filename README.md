@@ -142,3 +142,9 @@ gameta's sequencer (`mixer::Seq`: its room, echo, tape and limiter).
 - **The machines**: the Teletype's typebox clatter and bell while it prints,
   a CRT degaussing as the Tek comes on, the keys' clicks, the last tube's
   power-down.
+
+## License
+
+Licensed under either of the Apache License, Version 2.0
+([LICENSE-APACHE](LICENSE-APACHE)) or the MIT license
+([LICENSE-MIT](LICENSE-MIT)), at your option.

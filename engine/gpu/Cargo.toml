@@ -3,6 +3,7 @@ name = "gpu"
 description = "wgpu for gameta games: a device that logs errors instead of panicking, a window surface that survives loss, a 2D batch (rects, lines, text), CPU-drawn frames shown scaled, offscreen pictures read back as PNG."
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
 window = { workspace = true, default-features = false }

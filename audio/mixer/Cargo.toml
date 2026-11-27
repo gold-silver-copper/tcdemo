@@ -3,6 +3,7 @@ name = "mixer"
 description = "The sequencer: plays a song's notes through its tracks' instruments, each note from the sample its tick falls on, each track through its strip, the sum through a limiter; and writes the mix to a WAV file."
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
 dsp.workspace = true

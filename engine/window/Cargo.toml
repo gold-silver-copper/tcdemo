@@ -3,6 +3,7 @@ name = "window"
 description = "A window and its loop, input (keys, mouse with capture, wheel, typing, gamepads), a fixed-step clock."
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [features]
 default = ["pads"]

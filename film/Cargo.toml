@@ -3,6 +3,7 @@ name = "tcdemo"
 description = "TERMINAL COLLECTIVE: a demo of classic terminals in a lab at night, raymarched, to a chip-and-dubstep score."
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
 window = { workspace = true, default-features = false }

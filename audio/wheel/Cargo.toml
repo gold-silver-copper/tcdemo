@@ -3,6 +3,7 @@ name = "wheel"
 description = "The song as data: parts, phrases of lines in ticks, sections; its one text format, the edits, and the reading of a round into notes. No sound."
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
 seed.workspace = true

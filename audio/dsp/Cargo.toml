@@ -3,6 +3,7 @@ name = "dsp"
 description = "The building blocks of sound: oscillators, noise, envelopes, filters, delays, reverbs, resonators, granular playback and a beat clock. Std only, f32, no allocation while processing."
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
 
